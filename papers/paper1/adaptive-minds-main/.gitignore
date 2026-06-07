@@ -1,0 +1,109 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.docker/
+
+# Models (downloaded locally)
+base_model/
+loras/
+models/
+
+# Eval / training artefacts
+evals/results/
+training/loras/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+
+# ruff
+.ruff_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Session-private files (not committed)
+OSS_SESSION_LOG.md
+.battle_test/
+
+# Next.js UI build artefacts (Docker builds these inside the container)
+ui/node_modules/
+ui/.next/
+ui/out/
+ui/.env.local
+ui/next-env.d.ts
+
+# Remotion demo-video project: deps + render artefacts + the captured app
+# footage (regenerate via scripts/capture_demo.py → scripts/build_demo.sh).
+video/node_modules/
+video/out/
+video/public/app.mp4
+video/public/bgm.mp3
+# Raw BGM track is not redistributed (licensing) — the rendered docs/demo.mp4
+# carries the music; supply your own docs/bgm.mp3 to re-render.
+docs/bgm.mp3
+docs/.rec/
+
+# Re-allow the UI's typed API client; the broad `lib/` Python rule above
+# would otherwise swallow it (page.tsx imports from `@/lib/api`).
+!ui/src/lib/
+!ui/src/lib/**
